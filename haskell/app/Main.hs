@@ -92,6 +92,32 @@ import qualified AOC2022.Day23 as AOC2022
 import qualified AOC2022.Day24 as AOC2022
 import qualified AOC2022.Day25 as AOC2022
 
+import qualified AOC2026.Day01 as AOC2026
+import qualified AOC2026.Day02 as AOC2026
+import qualified AOC2026.Day03 as AOC2026
+import qualified AOC2026.Day04 as AOC2026
+import qualified AOC2026.Day05 as AOC2026
+import qualified AOC2026.Day06 as AOC2026
+import qualified AOC2026.Day07 as AOC2026
+import qualified AOC2026.Day08 as AOC2026
+import qualified AOC2026.Day09 as AOC2026
+import qualified AOC2026.Day10 as AOC2026
+import qualified AOC2026.Day11 as AOC2026
+import qualified AOC2026.Day12 as AOC2026
+import qualified AOC2026.Day13 as AOC2026
+import qualified AOC2026.Day14 as AOC2026
+import qualified AOC2026.Day15 as AOC2026
+import qualified AOC2026.Day16 as AOC2026
+import qualified AOC2026.Day17 as AOC2026
+import qualified AOC2026.Day18 as AOC2026
+import qualified AOC2026.Day19 as AOC2026
+import qualified AOC2026.Day20 as AOC2026
+import qualified AOC2026.Day21 as AOC2026
+import qualified AOC2026.Day22 as AOC2026
+import qualified AOC2026.Day23 as AOC2026
+import qualified AOC2026.Day24 as AOC2026
+import qualified AOC2026.Day25 as AOC2026
+
 problems :: M.Map String (String -> String)
 problems = M.fromList
     [ ("2018.01.1", AOC2018.day01a)
@@ -251,7 +277,57 @@ problems = M.fromList
     , ("2022.23.2", AOC2022.day23b)
     , ("2022.24.1", AOC2022.day24a)
     , ("2022.24.2", AOC2022.day24b)
-    , ("2022.25.1", AOC2022.day25a) ]
+    , ("2022.25.1", AOC2022.day25a)
+
+    , ("2026.01.1", AOC2026.day01a)
+    , ("2026.01.2", AOC2026.day01b)
+    , ("2026.02.1", AOC2026.day02a)
+    , ("2026.02.2", AOC2026.day02b)
+    , ("2026.03.1", AOC2026.day03a)
+    , ("2026.03.2", AOC2026.day03b)
+    , ("2026.04.1", AOC2026.day04a)
+    , ("2026.04.2", AOC2026.day04b)
+    , ("2026.05.1", AOC2026.day05a)
+    , ("2026.05.2", AOC2026.day05b)
+    , ("2026.06.1", AOC2026.day06a)
+    , ("2026.06.2", AOC2026.day06b)
+    , ("2026.07.1", AOC2026.day07a)
+    , ("2026.07.2", AOC2026.day07b)
+    , ("2026.08.1", AOC2026.day08a)
+    , ("2026.08.2", AOC2026.day08b)
+    , ("2026.09.1", AOC2026.day09a)
+    , ("2026.09.2", AOC2026.day09b)
+    , ("2026.10.1", AOC2026.day10a)
+    , ("2026.10.2", AOC2026.day10b)
+    , ("2026.11.1", AOC2026.day11a)
+    , ("2026.11.2", AOC2026.day11b)
+    , ("2026.12.1", AOC2026.day12a)
+    , ("2026.12.2", AOC2026.day12b)
+    , ("2026.13.1", AOC2026.day13a)
+    , ("2026.13.2", AOC2026.day13b)
+    , ("2026.14.1", AOC2026.day14a)
+    , ("2026.14.2", AOC2026.day14b)
+    , ("2026.15.1", AOC2026.day15a)
+    , ("2026.15.2", AOC2026.day15b)
+    , ("2026.16.1", AOC2026.day16a)
+    , ("2026.16.2", AOC2026.day16b)
+    , ("2026.17.1", AOC2026.day17a)
+    , ("2026.17.2", AOC2026.day17b)
+    , ("2026.18.1", AOC2026.day18a)
+    , ("2026.18.2", AOC2026.day18b)
+    , ("2026.19.1", AOC2026.day19a)
+    , ("2026.19.2", AOC2026.day19b)
+    , ("2026.20.1", AOC2026.day20a)
+    , ("2026.20.2", AOC2026.day20b)
+    , ("2026.21.1", AOC2026.day21a)
+    , ("2026.21.2", AOC2026.day21b)
+    , ("2026.22.1", AOC2026.day22a)
+    , ("2026.22.2", AOC2026.day22b)
+    , ("2026.23.1", AOC2026.day23a)
+    , ("2026.23.2", AOC2026.day23b)
+    , ("2026.24.1", AOC2026.day24a)
+    , ("2026.24.2", AOC2026.day24b)
+    , ("2026.25.1", AOC2026.day25a) ]
 
 main :: IO ()
 main = do

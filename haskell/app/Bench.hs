@@ -86,6 +86,32 @@ import qualified AOC2022.Day23 as AOC2022
 import qualified AOC2022.Day24 as AOC2022
 import qualified AOC2022.Day25 as AOC2022
 
+import qualified AOC2026.Day01 as AOC2026
+import qualified AOC2026.Day02 as AOC2026
+import qualified AOC2026.Day03 as AOC2026
+import qualified AOC2026.Day04 as AOC2026
+import qualified AOC2026.Day05 as AOC2026
+import qualified AOC2026.Day06 as AOC2026
+import qualified AOC2026.Day07 as AOC2026
+import qualified AOC2026.Day08 as AOC2026
+import qualified AOC2026.Day09 as AOC2026
+import qualified AOC2026.Day10 as AOC2026
+import qualified AOC2026.Day11 as AOC2026
+import qualified AOC2026.Day12 as AOC2026
+import qualified AOC2026.Day13 as AOC2026
+import qualified AOC2026.Day14 as AOC2026
+import qualified AOC2026.Day15 as AOC2026
+import qualified AOC2026.Day16 as AOC2026
+import qualified AOC2026.Day17 as AOC2026
+import qualified AOC2026.Day18 as AOC2026
+import qualified AOC2026.Day19 as AOC2026
+import qualified AOC2026.Day20 as AOC2026
+import qualified AOC2026.Day21 as AOC2026
+import qualified AOC2026.Day22 as AOC2026
+import qualified AOC2026.Day23 as AOC2026
+import qualified AOC2026.Day24 as AOC2026
+import qualified AOC2026.Day25 as AOC2026
+
 main = defaultMain
     [ env (readFile "in/2018.01.in") (bench "2018.01.1" . nf AOC2018.day01a)
     , env (readFile "in/2018.01.in") (bench "2018.01.2" . nf AOC2018.day01b)
@@ -244,4 +270,54 @@ main = defaultMain
     , env (readFile "in/2022.23.in") (bench "2022.23.2" . nf AOC2022.day23b)
     , env (readFile "in/2022.24.in") (bench "2022.24.1" . nf AOC2022.day24a)
     , env (readFile "in/2022.24.in") (bench "2022.24.2" . nf AOC2022.day24b)
-    , env (readFile "in/2022.25.in") (bench "2022.25.1" . nf AOC2022.day25a) ]
+    , env (readFile "in/2022.25.in") (bench "2022.25.1" . nf AOC2022.day25a)
+
+    , env (readFile "in/2026.01.in") (bench "2026.01.1" . nf AOC2026.day01a)
+    , env (readFile "in/2026.01.in") (bench "2026.01.2" . nf AOC2026.day01b)
+    , env (readFile "in/2026.02.in") (bench "2026.02.1" . nf AOC2026.day02a)
+    , env (readFile "in/2026.02.in") (bench "2026.02.2" . nf AOC2026.day02b)
+    , env (readFile "in/2026.03.in") (bench "2026.03.1" . nf AOC2026.day03a)
+    , env (readFile "in/2026.03.in") (bench "2026.03.2" . nf AOC2026.day03b)
+    , env (readFile "in/2026.04.in") (bench "2026.04.1" . nf AOC2026.day04a)
+    , env (readFile "in/2026.04.in") (bench "2026.04.2" . nf AOC2026.day04b)
+    , env (readFile "in/2026.05.in") (bench "2026.05.1" . nf AOC2026.day05a)
+    , env (readFile "in/2026.05.in") (bench "2026.05.2" . nf AOC2026.day05b)
+    , env (readFile "in/2026.06.in") (bench "2026.06.1" . nf AOC2026.day06a)
+    , env (readFile "in/2026.06.in") (bench "2026.06.2" . nf AOC2026.day06b)
+    , env (readFile "in/2026.07.in") (bench "2026.07.1" . nf AOC2026.day07a)
+    , env (readFile "in/2026.07.in") (bench "2026.07.2" . nf AOC2026.day07b)
+    , env (readFile "in/2026.08.in") (bench "2026.08.1" . nf AOC2026.day08a)
+    , env (readFile "in/2026.08.in") (bench "2026.08.2" . nf AOC2026.day08b)
+    , env (readFile "in/2026.09.in") (bench "2026.09.1" . nf AOC2026.day09a)
+    , env (readFile "in/2026.09.in") (bench "2026.09.2" . nf AOC2026.day09b)
+    , env (readFile "in/2026.10.in") (bench "2026.10.1" . nf AOC2026.day10a)
+    , env (readFile "in/2026.10.in") (bench "2026.10.2" . nf AOC2026.day10b)
+    , env (readFile "in/2026.11.in") (bench "2026.11.1" . nf AOC2026.day11a)
+    , env (readFile "in/2026.11.in") (bench "2026.11.2" . nf AOC2026.day11b)
+    , env (readFile "in/2026.12.in") (bench "2026.12.1" . nf AOC2026.day12a)
+    , env (readFile "in/2026.12.in") (bench "2026.12.2" . nf AOC2026.day12b)
+    , env (readFile "in/2026.13.in") (bench "2026.13.1" . nf AOC2026.day13a)
+    , env (readFile "in/2026.13.in") (bench "2026.13.2" . nf AOC2026.day13b)
+    , env (readFile "in/2026.14.in") (bench "2026.14.1" . nf AOC2026.day14a)
+    , env (readFile "in/2026.14.in") (bench "2026.14.2" . nf AOC2026.day14b)
+    , env (readFile "in/2026.15.in") (bench "2026.15.1" . nf AOC2026.day15a)
+    , env (readFile "in/2026.15.in") (bench "2026.15.2" . nf AOC2026.day15b)
+    , env (readFile "in/2026.16.in") (bench "2026.16.1" . nf AOC2026.day16a)
+    , env (readFile "in/2026.16.in") (bench "2026.16.2" . nf AOC2026.day16b)
+    , env (readFile "in/2026.17.in") (bench "2026.17.1" . nf AOC2026.day17a)
+    , env (readFile "in/2026.17.in") (bench "2026.17.2" . nf AOC2026.day17b)
+    , env (readFile "in/2026.18.in") (bench "2026.18.1" . nf AOC2026.day18a)
+    , env (readFile "in/2026.18.in") (bench "2026.18.2" . nf AOC2026.day18b)
+    , env (readFile "in/2026.19.in") (bench "2026.19.1" . nf AOC2026.day19a)
+    , env (readFile "in/2026.19.in") (bench "2026.19.2" . nf AOC2026.day19b)
+    , env (readFile "in/2026.20.in") (bench "2026.20.1" . nf AOC2026.day20a)
+    , env (readFile "in/2026.20.in") (bench "2026.20.2" . nf AOC2026.day20b)
+    , env (readFile "in/2026.21.in") (bench "2026.21.1" . nf AOC2026.day21a)
+    , env (readFile "in/2026.21.in") (bench "2026.21.2" . nf AOC2026.day21b)
+    , env (readFile "in/2026.22.in") (bench "2026.22.1" . nf AOC2026.day22a)
+    , env (readFile "in/2026.22.in") (bench "2026.22.2" . nf AOC2026.day22b)
+    , env (readFile "in/2026.23.in") (bench "2026.23.1" . nf AOC2026.day23a)
+    , env (readFile "in/2026.23.in") (bench "2026.23.2" . nf AOC2026.day23b)
+    , env (readFile "in/2026.24.in") (bench "2026.24.1" . nf AOC2026.day24a)
+    , env (readFile "in/2026.24.in") (bench "2026.24.2" . nf AOC2026.day24b)
+    , env (readFile "in/2026.25.in") (bench "2026.25.1" . nf AOC2026.day25a) ]
