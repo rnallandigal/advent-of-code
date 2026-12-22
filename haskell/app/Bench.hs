@@ -1,7 +1,10 @@
 module Main where
 
+import           Control.DeepSeq (NFData)
 import           Criterion
 import           Criterion.Main
+
+import           Lib (Day, parseInput, showOutput, solvePartA, solvePartB)
 
 import qualified AOC2018.Day01 as AOC2018
 import qualified AOC2018.Day02 as AOC2018
@@ -86,7 +89,7 @@ import qualified AOC2022.Day23 as AOC2022
 import qualified AOC2022.Day24 as AOC2022
 import qualified AOC2022.Day25 as AOC2022
 
-import qualified AOC2026.Day01 as AOC2026
+import qualified AOC2026.Day01
 import qualified AOC2026.Day02 as AOC2026
 import qualified AOC2026.Day03 as AOC2026
 import qualified AOC2026.Day04 as AOC2026
@@ -111,6 +114,19 @@ import qualified AOC2026.Day22 as AOC2026
 import qualified AOC2026.Day23 as AOC2026
 import qualified AOC2026.Day24 as AOC2026
 import qualified AOC2026.Day25 as AOC2026
+
+benchDay :: (NFData i, NFData a) => String -> Day i a -> Benchmark
+benchDay label day =
+    env (readFile ("in/" ++ label ++ ".in")) $ \raw ->
+        bgroup label
+            [ bench "input" $ nf (parseInput day) raw
+            , env (pure (parseInput day raw)) solvers
+            ]
+    where
+        solvers xs = bgroup "solve"
+            [ bench "a" $ nf (solvePartA day) xs
+            , bench "b" $ nf (solvePartB day) xs
+            ]
 
 main = defaultMain
     [ env (readFile "in/2018.01.in") (bench "2018.01.1" . nf AOC2018.day01a)
@@ -272,8 +288,7 @@ main = defaultMain
     , env (readFile "in/2022.24.in") (bench "2022.24.2" . nf AOC2022.day24b)
     , env (readFile "in/2022.25.in") (bench "2022.25.1" . nf AOC2022.day25a)
 
-    , env (readFile "in/2026.01.in") (bench "2026.01.1" . nf AOC2026.day01a)
-    , env (readFile "in/2026.01.in") (bench "2026.01.2" . nf AOC2026.day01b)
+    , benchDay "2026.01" AOC2026.Day01.day01
     , env (readFile "in/2026.02.in") (bench "2026.02.1" . nf AOC2026.day02a)
     , env (readFile "in/2026.02.in") (bench "2026.02.2" . nf AOC2026.day02b)
     , env (readFile "in/2026.03.in") (bench "2026.03.1" . nf AOC2026.day03a)

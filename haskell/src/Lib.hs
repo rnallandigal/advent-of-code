@@ -14,6 +14,13 @@ import           Data.Text.Lazy (unpack)
 import           Linear.V2
 import qualified Text.Pretty.Simple as T
 
+data Day i a = Day
+    { parseInput :: String -> i
+    , solvePartA :: i -> a
+    , solvePartB :: i -> a
+    , showOutput :: a -> String
+    }
+
 -- pretty print data with the given terminal width
 pShow :: (Show a) => Int -> a -> String
 pShow w = unpack . T.pShowOpt T.defaultOutputOptionsNoColor

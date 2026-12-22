@@ -6,6 +6,7 @@ import           Text.Printf (printf)
 import           Text.Regex.TDFA
 
 import           Command
+import           Lib (Day, parseInput, showOutput, solvePartA, solvePartB)
 
 -- file path must match module name
 -- module names may not start with a digit
@@ -279,8 +280,8 @@ problems = M.fromList
     , ("2022.24.2", AOC2022.day24b)
     , ("2022.25.1", AOC2022.day25a)
 
-    , ("2026.01.1", AOC2026.day01a)
-    , ("2026.01.2", AOC2026.day01b)
+    , ("2026.01.1", runPart solvePartA AOC2026.day01)
+    , ("2026.01.2", runPart solvePartB AOC2026.day01)
     , ("2026.02.1", AOC2026.day02a)
     , ("2026.02.2", AOC2026.day02b)
     , ("2026.03.1", AOC2026.day03a)
@@ -340,3 +341,6 @@ handle :: String -> IO ()
 handle p = run p >>= printSoln where
     printSoln = putStrLn . printf "%s: %s" p
     run p = readFile (printf "in/%s.in" $ take 7 p) <&> problems M.! p
+
+runPart :: (Day i a -> i -> a) -> Day i a -> String -> String
+runPart part day = showOutput day . part day . parseInput day
