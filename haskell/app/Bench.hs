@@ -90,7 +90,7 @@ import qualified AOC2022.Day24 as AOC2022
 import qualified AOC2022.Day25 as AOC2022
 
 import qualified AOC2026.Day01
-import qualified AOC2026.Day02 as AOC2026
+import qualified AOC2026.Day02
 import qualified AOC2026.Day03 as AOC2026
 import qualified AOC2026.Day04 as AOC2026
 import qualified AOC2026.Day05 as AOC2026
@@ -289,8 +289,7 @@ main = defaultMain
     , env (readFile "in/2022.25.in") (bench "2022.25.1" . nf AOC2022.day25a)
 
     , benchDay "2026.01" AOC2026.Day01.day01
-    , env (readFile "in/2026.02.in") (bench "2026.02.1" . nf AOC2026.day02a)
-    , env (readFile "in/2026.02.in") (bench "2026.02.2" . nf AOC2026.day02b)
+    , benchDay "2026.02" AOC2026.Day02.day02
     , env (readFile "in/2026.03.in") (bench "2026.03.1" . nf AOC2026.day03a)
     , env (readFile "in/2026.03.in") (bench "2026.03.2" . nf AOC2026.day03b)
     , env (readFile "in/2026.04.in") (bench "2026.04.1" . nf AOC2026.day04a)

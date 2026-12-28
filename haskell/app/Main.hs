@@ -282,8 +282,8 @@ problems = M.fromList
 
     , ("2026.01.1", runPart solvePartA AOC2026.day01)
     , ("2026.01.2", runPart solvePartB AOC2026.day01)
-    , ("2026.02.1", AOC2026.day02a)
-    , ("2026.02.2", AOC2026.day02b)
+    , ("2026.02.1", runPart solvePartA AOC2026.day02)
+    , ("2026.02.2", runPart solvePartB AOC2026.day02)
     , ("2026.03.1", AOC2026.day03a)
     , ("2026.03.2", AOC2026.day03b)
     , ("2026.04.1", AOC2026.day04a)
